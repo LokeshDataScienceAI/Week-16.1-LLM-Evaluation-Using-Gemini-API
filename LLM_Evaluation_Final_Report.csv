@@ -1,0 +1,12 @@
+Question,Generated Answer,Expected Answer,Correctness,Relevance,Completeness,Groundedness,Hallucination Check
+What is the total sales?,"The total sales is 180,000.",180000,Correct,Relevant,Complete,Grounded,No Hallucination Detected
+What is the average sales?,"Based on the provided business data, the average sales is 36,000.0.",36000,Correct,Relevant,Complete,Grounded,No Hallucination Detected
+Which product has the highest sales?,"Based on the provided business data, the product with the highest sales is the **Laptop** (with total sales of 95,000 across Chennai and Trichy, and noted as the Highest Sales Product in the dataset).",Laptop,Correct,Relevant,Complete,Grounded,No Hallucination Detected
+Which region has the highest sales?,"Based on the provided business data, the sales by region are as follows:
+
+* **Chennai:** 50,000 (Laptop) + 35,000 (Mobile) = **85,000**
+* **Trichy:** 30,000 (Mobile) + 45,000 (Laptop) = **75,000**
+* **Bangalore:** **20,000** (Tablet)
+
+Therefore, **Chennai** has the highest sales with a total of 85,000.",Chennai,Correct,Relevant,Complete,Grounded,No Hallucination Detected
+Which product has the lowest sales?,"Based on the provided business data, the product with the lowest sales is the **Tablet** (with sales of 20,000 in the Bangalore region).",Tablet,Correct,Relevant,Complete,Grounded,No Hallucination Detected

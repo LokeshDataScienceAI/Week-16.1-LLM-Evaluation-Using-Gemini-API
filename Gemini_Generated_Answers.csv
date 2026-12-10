@@ -1,0 +1,12 @@
+Question,Generated Answer
+What is the total sales?,"The total sales is 180,000."
+What is the average sales?,"Based on the provided business data, the average sales is 36,000.0."
+Which product has the highest sales?,"Based on the provided business data, the product with the highest sales is the **Laptop** (with total sales of 95,000 across Chennai and Trichy, and noted as the Highest Sales Product in the dataset)."
+Which region has the highest sales?,"Based on the provided business data, the sales by region are as follows:
+
+* **Chennai:** 50,000 (Laptop) + 35,000 (Mobile) = **85,000**
+* **Trichy:** 30,000 (Mobile) + 45,000 (Laptop) = **75,000**
+* **Bangalore:** **20,000** (Tablet)
+
+Therefore, **Chennai** has the highest sales with a total of 85,000."
+Which product has the lowest sales?,"Based on the provided business data, the product with the lowest sales is the **Tablet** (with sales of 20,000 in the Bangalore region)."
